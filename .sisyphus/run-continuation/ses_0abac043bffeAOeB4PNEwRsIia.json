@@ -1,0 +1,11 @@
+{
+  "sessionID": "ses_0abac043bffeAOeB4PNEwRsIia",
+  "updatedAt": "2026-07-12T03:26:34.492Z",
+  "sources": {
+    "stop": {
+      "state": "stopped",
+      "reason": "continuation stopped",
+      "updatedAt": "2026-07-12T03:26:34.492Z"
+    }
+  }
+}
